@@ -1,0 +1,39 @@
+{
+  "enabled": true,
+  "label": "জরুরি সংবাদ",
+  "speedSeconds": 38,
+  "items": [
+    {
+      "id": "brk-1",
+      "text": "পদ্মা রেল সংযোগে যাত্রী ও পণ্য পরিবহন বেড়েছে রেকর্ড হারে, নতুন সময়সূচি ঘোষণা",
+      "articleSlug": "padma-rail-connectivity-boosts-regional-trade",
+      "priority": "high",
+      "enabled": true,
+      "createdAt": "2026-12-20T09:15:00+06:00"
+    },
+    {
+      "id": "brk-2",
+      "text": "ঢাকা মেট্রোরেলের সকাল ও সন্ধ্যার পিক আওয়ারে ট্রেন চলাচলের ব্যবধান আরও কমানো হলো",
+      "articleSlug": "dhaka-metro-rail-peak-hour-frequency-update",
+      "priority": "high",
+      "enabled": true,
+      "createdAt": "2026-12-20T08:40:00+06:00"
+    },
+    {
+      "id": "brk-3",
+      "text": "চট্টগ্রাম বন্দরে স্বয়ংক্রিয় কনটেইনার হ্যান্ডলিং চালুর ফলে জাহাজের গড় অপেক্ষমাণ সময় কমলো",
+      "articleSlug": "chattogram-port-digital-turnaround-record",
+      "priority": "normal",
+      "enabled": true,
+      "createdAt": "2026-12-20T07:50:00+06:00"
+    },
+    {
+      "id": "brk-4",
+      "text": "মিরপুরে দিবারাত্রির সিরিজে রোমাঞ্চকর জয় বাংলাদেশের, সিরিজ জয়ের পথে টাইগাররা",
+      "articleSlug": "bangladesh-cricket-thrilling-floodlight-victory",
+      "priority": "normal",
+      "enabled": true,
+      "createdAt": "2026-12-20T07:10:00+06:00"
+    }
+  ]
+}

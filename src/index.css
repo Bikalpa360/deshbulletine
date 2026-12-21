@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Noto Serif Bengali", "Playfair Display", Georgia, serif;
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", "Noto Serif Bengali", Georgia, serif;
+  --color-crimson: #B91C1C;
+  --color-crimson-dark: #991B1B;
+  --color-navy: #0F172A;
+  --color-ink: #18181B;
+  --color-paper: #FFFFFF;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.editorial-rule {
+  border-top: 1px solid rgba(15, 23, 42, 0.14);
+}
+.dark .editorial-rule {
+  border-top: 1px solid rgba(226, 232, 240, 0.14);
+}
+
+.editorial-double-rule {
+  border-top: 2px solid #0F172A;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.18);
+  height: 5px;
+}
+.dark .editorial-double-rule {
+  border-top: 2px solid #E2E8F0;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.22);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.breaking-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll var(--ticker-duration, 36s) linear infinite;
+}
+
+.breaking-marquee:hover,
+.breaking-marquee.paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breaking-marquee {
+    animation: none;
+    overflow-x: auto;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  article {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

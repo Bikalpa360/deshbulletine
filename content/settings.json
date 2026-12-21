@@ -1,0 +1,61 @@
+{
+  "siteName": "দেশ বুলেটিন",
+  "englishName": "Desh Bulletin",
+  "tagline": "সত্যের সন্ধানে, সংবাদের অঙ্গীকার",
+  "description": "বাংলাদেশের জাতীয়, রাজনীতি, আন্তর্জাতিক, অর্থনীতি, খেলাধুলা, বিনোদন, প্রযুক্তি, স্বাস্থ্য ও শিক্ষার নির্ভরযোগ্য ডিজিটাল সংবাদ পোর্টাল।",
+  "siteUrl": "https://deshbulletinebd.blogspot.com",
+  "logoText": "দেশ বুলেটিন",
+  "faviconUrl": "/favicon.svg",
+  "editorName": "আহমেদ রাশেদ",
+  "publisherName": "দেশ বুলেটিন মিডিয়া লিমিটেড",
+  "address": "বাড়ি ৪২, সড়ক ১২, ধানমন্ডি, ঢাকা-১২০৯, বাংলাদেশ",
+  "phone": "+৮৮০ ২-৯১২৩৪৫৬",
+  "email": "news@deshbulletin.example",
+  "copyrightText": "© ২০২৬ দেশ বুলেটিন (Desh Bulletin)। সর্বস্বত্ব সংরক্ষিত।",
+  "showEnglishDate": true,
+  "defaultTheme": "light",
+  "primaryColor": "#0F172A",
+  "accentColor": "#B91C1C",
+  "social": {
+    "facebook": "https://facebook.com",
+    "youtube": "https://youtube.com",
+    "x": "https://x.com",
+    "instagram": "https://instagram.com",
+    "whatsapp": "https://whatsapp.com"
+  },
+  "seo": {
+    "metaTitle": "দেশ বুলেটিন – সত্যের সন্ধানে, সংবাদের অঙ্গীকার | Desh Bulletin",
+    "metaDescription": "বাংলাদেশের সর্বশেষ জাতীয়, রাজনীতি, আন্তর্জাতিক, অর্থনীতি, খেলাধুলা, বিনোদন, প্রযুক্তি, স্বাস্থ্য ও শিক্ষার নির্ভরযোগ্য সংবাদ পড়ুন দেশ বুলেটিনে।",
+    "googleSiteVerification": "",
+    "googleAnalyticsId": "",
+    "defaultOgImage": "/src/assets/images/hero_padma_bridge_dhaka_1797818413799.jpg"
+  },
+  "header": {
+    "sticky": true,
+    "showSearch": true,
+    "showThemeToggle": true,
+    "showAdminLink": true
+  },
+  "footer": {
+    "aboutSummary": "দেশ বুলেটিন বস্তুনিষ্ঠ, নিরপেক্ষ ও অনুসন্ধানী সাংবাদিকতায় বিশ্বাসী। দেশ-বিদেশের নির্ভরযোগ্য সংবাদ দ্রুততম সময়ে পাঠকের কাছে পৌঁছে দেওয়াই আমাদের অঙ্গীকার।",
+    "editorialNote": "প্রকাশিত প্রতিটি সংবাদ আমাদের সম্পাদকীয় নীতিমালা ও যাচাইকরণ প্রক্রিয়ার মাধ্যমে প্রকাশ করা হয়।"
+  },
+  "homepageSections": {
+    "breakingNews": true,
+    "featuredLead": true,
+    "latestNews": true,
+    "national": true,
+    "politics": true,
+    "international": true,
+    "economy": true,
+    "sports": true,
+    "entertainment": true,
+    "technology": true,
+    "health": true,
+    "education": true,
+    "editorsChoice": true,
+    "videoNews": true,
+    "mostRead": true,
+    "showSidebar": true
+  }
+}

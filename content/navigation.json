@@ -1,0 +1,110 @@
+{
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": "প্রচ্ছদ",
+      "slug": "/",
+      "type": "home",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "nav-national",
+      "label": "জাতীয়",
+      "slug": "national",
+      "type": "category",
+      "enabled": true,
+      "order": 2,
+      "children": [
+        {
+          "id": "nav-country",
+          "label": "সারাদেশ",
+          "slug": "saradesh",
+          "type": "category",
+          "enabled": true,
+          "order": 1
+        },
+        {
+          "id": "nav-dhaka",
+          "label": "ঢাকা",
+          "slug": "dhaka",
+          "type": "category",
+          "enabled": true,
+          "order": 2
+        },
+        {
+          "id": "nav-chattogram",
+          "label": "চট্টগ্রাম",
+          "slug": "chattogram",
+          "type": "category",
+          "enabled": true,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "nav-politics",
+      "label": "রাজনীতি",
+      "slug": "politics",
+      "type": "category",
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": "nav-international",
+      "label": "আন্তর্জাতিক",
+      "slug": "international",
+      "type": "category",
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": "nav-economy",
+      "label": "অর্থনীতি",
+      "slug": "economy",
+      "type": "category",
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": "nav-sports",
+      "label": "খেলাধুলা",
+      "slug": "sports",
+      "type": "category",
+      "enabled": true,
+      "order": 6
+    },
+    {
+      "id": "nav-entertainment",
+      "label": "বিনোদন",
+      "slug": "entertainment",
+      "type": "category",
+      "enabled": true,
+      "order": 7
+    },
+    {
+      "id": "nav-technology",
+      "label": "প্রযুক্তি",
+      "slug": "technology",
+      "type": "category",
+      "enabled": true,
+      "order": 8
+    },
+    {
+      "id": "nav-health",
+      "label": "স্বাস্থ্য",
+      "slug": "health",
+      "type": "category",
+      "enabled": true,
+      "order": 9
+    },
+    {
+      "id": "nav-education",
+      "label": "শিক্ষা",
+      "slug": "education",
+      "type": "category",
+      "enabled": true,
+      "order": 10
+    }
+  ]
+}

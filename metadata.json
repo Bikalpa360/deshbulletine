@@ -1,0 +1,6 @@
+{
+  "name": "দেশ বুলেটিন – Desh Bulletin",
+  "description": "সত্যের সন্ধানে, সংবাদের অঙ্গীকার — বাংলাদেশের নির্ভরযোগ্য আধুনিক ডিজিটাল সংবাদ পোর্টাল, অ্যাডমিন সিএমএস ও নেটলিফাই-রেডি প্রকাশনা ব্যবস্থা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

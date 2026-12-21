@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>দেশ বুলেটিন – সত্যের সন্ধানে, সংবাদের অঙ্গীকার | Desh Bulletin</title>
+    <meta
+      name="description"
+      content="দেশ বুলেটিন (Desh Bulletin) — বাংলাদেশের জাতীয়, রাজনীতি, আন্তর্জাতিক, অর্থনীতি, খেলাধুলা, বিনোদন, প্রযুক্তি, স্বাস্থ্য ও শিক্ষার সর্বশেষ নির্ভরযোগ্য সংবাদ।"
+    />
+    <meta property="og:title" content="দেশ বুলেটিন – Desh Bulletin" />
+    <meta
+      property="og:description"
+      content="সত্যের সন্ধানে, সংবাদের অঙ্গীকার — বাংলাদেশের সর্বশেষ ও নির্ভরযোগ্য সংবাদ পোর্টাল।"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="দেশ বুলেটিন" />
+    <meta property="og:locale" content="bn_BD" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="দেশ বুলেটিন – Desh Bulletin" />
+    <meta
+      name="twitter:description"
+      content="সত্যের সন্ধানে, সংবাদের অঙ্গীকার — বাংলাদেশের সর্বশেষ ও নির্ভরযোগ্য সংবাদ পোর্টাল।"
+    />
+    <meta name="theme-color" content="#0F172A" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NewsMediaOrganization",
+        "name": "দেশ বুলেটিন",
+        "alternateName": "Desh Bulletin",
+        "url": "https://deshbulletinebd.blogspot.com",
+        "slogan": "সত্যের সন্ধানে, সংবাদের অঙ্গীকার",
+        "inLanguage": "bn-BD",
+        "sameAs": []
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" defer></script>
+    <script>
+      if (window.location.hash && /invite_token|recovery_token|confirmation_token/.test(window.location.hash)) {
+        window.addEventListener("load", function () {
+          if (window.netlifyIdentity) {
+            window.netlifyIdentity.on("init", function (user) {
+              if (!user) {
+                window.netlifyIdentity.on("login", function () {
+                  document.location.href = "/admin/";
+                });
+              }
+            });
+            window.netlifyIdentity.open();
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

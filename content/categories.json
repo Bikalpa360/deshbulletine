@@ -1,0 +1,108 @@
+{
+  "categories": [
+    {
+      "slug": "national",
+      "name": "জাতীয়",
+      "englishName": "National",
+      "description": "বাংলাদেশের জাতীয় গুরুত্বপূর্ণ সংবাদ, সরকারি সিদ্ধান্ত ও জনগুরুত্বপূর্ণ প্রতিবেদন।",
+      "order": 1,
+      "enabled": true,
+      "image": "/src/assets/images/national_dhaka_metro_1797818415287.jpg"
+    },
+    {
+      "slug": "saradesh",
+      "name": "সারাদেশ",
+      "englishName": "Countrywide",
+      "description": "জেলা ও উপজেলা পর্যায়ের মাঠপর্যায়ের সর্বশেষ খবর ও জনদুর্ভোগের প্রতিবেদন।",
+      "order": 2,
+      "enabled": true,
+      "parentSlug": "national"
+    },
+    {
+      "slug": "dhaka",
+      "name": "ঢাকা",
+      "englishName": "Dhaka",
+      "description": "রাজধানী ঢাকার নাগরিক সেবা, মেট্রোরেল, যানজট ও উন্নয়ন সংবাদ।",
+      "order": 3,
+      "enabled": true,
+      "parentSlug": "national"
+    },
+    {
+      "slug": "chattogram",
+      "name": "চট্টগ্রাম",
+      "englishName": "Chattogram",
+      "description": "বন্দরনগরী চট্টগ্রাম, কর্ণফুলী ও পার্বত্য অঞ্চলের সর্বশেষ খবর।",
+      "order": 4,
+      "enabled": true,
+      "parentSlug": "national"
+    },
+    {
+      "slug": "politics",
+      "name": "রাজনীতি",
+      "englishName": "Politics",
+      "description": "রাজনৈতিক বিশ্লেষণ, নির্বাচন, সংসদ ও নীতিগত আলোচনার নিরপেক্ষ খবর।",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "slug": "international",
+      "name": "আন্তর্জাতিক",
+      "englishName": "International",
+      "description": "দক্ষিণ এশিয়া ও বিশ্বের কূটনীতি, বাণিজ্য এবং সমসাময়িক ঘটনাপ্রবাহ।",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "slug": "economy",
+      "name": "অর্থনীতি",
+      "englishName": "Economy",
+      "description": "ব্যাংকিং, রপ্তানি, বন্দর বাণিজ্য, পুঁজিবাজার ও কৃষি অর্থনীতির বিশ্লেষণ।",
+      "order": 7,
+      "enabled": true,
+      "image": "/src/assets/images/economy_chittagong_port_1797818415886.jpg"
+    },
+    {
+      "slug": "sports",
+      "name": "খেলাধুলা",
+      "englishName": "Sports",
+      "description": "ক্রিকেট, ফুটবল ও আন্তর্জাতিক ক্রীড়াঙ্গনের তাৎক্ষণিক ফলাফল ও বিশ্লেষণ।",
+      "order": 8,
+      "enabled": true,
+      "image": "/src/assets/images/sports_cricket_match_1797818415094.jpg"
+    },
+    {
+      "slug": "entertainment",
+      "name": "বিনোদন",
+      "englishName": "Entertainment",
+      "description": "চলচ্চিত্র, সাহিত্য, সংগীত, নাটক ও বাঙালি সংস্কৃতির বিশেষ আয়োজন।",
+      "order": 9,
+      "enabled": true,
+      "image": "/src/assets/images/culture_bengali_heritage_1797818416346.jpg"
+    },
+    {
+      "slug": "technology",
+      "name": "প্রযুক্তি",
+      "englishName": "Technology",
+      "description": "তথ্যপ্রযুক্তি, স্টার্টআপ, কৃত্রিম বুদ্ধিমত্তা ও ডিজিটাল উদ্ভাবনের খবর।",
+      "order": 10,
+      "enabled": true,
+      "image": "/src/assets/images/tech_dhaka_innovation_1797818416170.jpg"
+    },
+    {
+      "slug": "health",
+      "name": "স্বাস্থ্য",
+      "englishName": "Health",
+      "description": "জনস্বাস্থ্য, চিকিৎসা গবেষণা, পুষ্টি ও জীবনযাপন বিষয়ক পরামর্শ।",
+      "order": 11,
+      "enabled": true
+    },
+    {
+      "slug": "education",
+      "name": "শিক্ষা",
+      "englishName": "Education",
+      "description": "বিশ্ববিদ্যালয়, বোর্ড পরীক্ষা, বৃত্তি ও আধুনিক শিক্ষাব্যবস্থার সর্বশেষ তথ্য।",
+      "order": 12,
+      "enabled": true
+    }
+  ]
+}

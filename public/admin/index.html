@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>দেশ বুলেটিন সিএমএস (Decap CMS) – Admin</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <style>
+      #identity-help {
+        display: none;
+        max-width: 640px;
+        margin: 40px auto;
+        padding: 24px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        background: #f8fafc;
+        color: #0f172a;
+        font-family: system-ui, -apple-system, sans-serif;
+        line-height: 1.7;
+      }
+      #identity-help h2 { margin-top: 0; color: #b91c1c; }
+      #identity-help ol { padding-left: 20px; }
+    </style>
+  </head>
+  <body>
+    <div id="identity-help">
+      <h2>Netlify Identity চালু করা হয়নি</h2>
+      <p>Netlify-তে <strong>/admin/</strong> প্যানেলে লগইন করতে নিচের ধাপগুলো একবার সম্পন্ন করুন:</p>
+      <ol>
+        <li>প্রজেক্টের <strong>GitHub সোর্স ZIP</strong> একটি GitHub রিপোজিটরিতে আপলোড করে Netlify-তে যুক্ত করুন।</li>
+        <li>Netlify ড্যাশবোর্ডে <strong>Site configuration → Identity → Enable Identity</strong> চালু করুন।</li>
+        <li><strong>Registration preferences</strong> → <strong>Invite only</strong> নির্বাচন করুন।</li>
+        <li><strong>Services → Git Gateway → Enable Git Gateway</strong> চালু করুন।</li>
+        <li><strong>Identity → Invite users</strong> থেকে আপনার ইমেইল (যেমন <code>bikalpa2021@gmail.com</code>) ইনভাইট করুন এবং ইমেইল লিংক খুলে পাসওয়ার্ড সেট করুন।</li>
+      </ol>
+    </div>
+    <script src="https://unpkg.com/decap-cms@^3.3.3/dist/decap-cms.js"></script>
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("error", function () {
+          var box = document.getElementById("identity-help");
+          if (box) box.style.display = "block";
+        });
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

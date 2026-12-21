@@ -1,0 +1,6 @@
+# Netlify Redirects for দেশ বুলেটিন (Desh Bulletin)
+/admin              /admin/index.html        200
+/admin/*            /admin/index.html        200
+/news/:slug         /news/:slug/index.html   200
+/category/:slug     /category/:slug/index.html 200
+/*                  /index.html              200

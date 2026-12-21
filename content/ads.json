@@ -1,0 +1,93 @@
+{
+  "globalEnabled": false,
+  "popunderEnabled": false,
+  "popunderCode": "<!-- এখানে অ্যাডস্টেরা Popunder স্ক্রিপ্ট কোড বসান (নেটলিফাই বা প্রোডাকশন সার্ভারে সক্রিয় হবে) -->",
+  "socialBarEnabled": false,
+  "socialBarCode": "<!-- এখানে অ্যাডস্টেরা Social Bar স্ক্রিপ্ট কোড বসান -->",
+  "banners": [
+    {
+      "id": "ad-below-nav",
+      "name": "নেভিগেশনের নিচে ব্যানার",
+      "location": "below-nav",
+      "enabled": true,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 728,
+      "height": 90,
+      "note": "Adsterra 728x90 / 320x50 রেসপনসিভ ব্যানার প্লেসহোল্ডার"
+    },
+    {
+      "id": "ad-homepage-top",
+      "name": "হোমপেজ টপ ব্যানার",
+      "location": "homepage-top",
+      "enabled": false,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 970,
+      "height": 90,
+      "note": "প্রচ্ছদের প্রধান সংবাদের নিচে"
+    },
+    {
+      "id": "ad-between-sections",
+      "name": "সেকশনের মধ্যবর্তী ব্যানার",
+      "location": "between-sections",
+      "enabled": true,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 728,
+      "height": 90,
+      "note": "হোমপেজের সংবাদ বিভাগগুলোর মাঝে"
+    },
+    {
+      "id": "ad-sidebar",
+      "name": "সাইডবার বিজ্ঞাপন",
+      "location": "sidebar",
+      "enabled": true,
+      "desktopEnabled": true,
+      "mobileEnabled": false,
+      "code": "",
+      "width": 300,
+      "height": 250,
+      "note": "Adsterra 300x250 নেটিভ/ব্যানার প্লেসমেন্ট"
+    },
+    {
+      "id": "ad-in-article",
+      "name": "সংবাদের ভেতরে বিজ্ঞাপন",
+      "location": "in-article",
+      "enabled": true,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 336,
+      "height": 280,
+      "note": "সংবাদ পড়ার মাঝে মাঝারি ব্যানার"
+    },
+    {
+      "id": "ad-below-article",
+      "name": "সংবাদের নিচে বিজ্ঞাপন",
+      "location": "below-article",
+      "enabled": true,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 728,
+      "height": 90,
+      "note": "সম্পর্কিত সংবাদের ওপরে"
+    },
+    {
+      "id": "ad-footer",
+      "name": "ফুটার বিজ্ঞাপন",
+      "location": "footer",
+      "enabled": false,
+      "desktopEnabled": true,
+      "mobileEnabled": true,
+      "code": "",
+      "width": 728,
+      "height": 90,
+      "note": "ফুটারের ঠিক ওপরে"
+    }
+  ]
+}

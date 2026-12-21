@@ -1,0 +1,141 @@
+# Decap CMS Configuration for দেশ বুলেটিন (Desh Bulletin)
+# Requires Netlify Identity + Git Gateway enabled on your Netlify site connected to GitHub.
+# See README.md for step-by-step one-time GitHub and Netlify authentication setup.
+
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "content: create {{collection}} {{slug}}"
+    update: "content: update {{collection}} {{slug}}"
+    delete: "content: delete {{collection}} {{slug}}"
+    uploadMedia: "media: upload {{path}}"
+    deleteMedia: "media: delete {{path}}"
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+site_url: "https://deshbulletinebd.blogspot.com"
+display_url: "https://deshbulletinebd.blogspot.com"
+locale: "en"
+
+collections:
+  - name: "site_content"
+    label: "সংবাদ ও পোর্টাল ব্যবস্থাপনা (Content & Config)"
+    files:
+      - name: "articles"
+        label: "সকল সংবাদ (Articles)"
+        file: "content/articles.json"
+        fields:
+          - label: "Articles"
+            name: "articles"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.status}})"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Slug (SEO URL)", name: "slug", widget: "string" }
+              - { label: "শিরোনাম (Headline)", name: "title", widget: "string" }
+              - { label: "উপ-শিরোনাম (Subheadline)", name: "subtitle", widget: "string", required: false }
+              - { label: "সংক্ষিপ্ত সারসংক্ষেপ (Excerpt)", name: "excerpt", widget: "text" }
+              - { label: "বিস্তারিত সংবাদ (Content / Markdown)", name: "content", widget: "markdown" }
+              - { label: "বিভাগ স্লাগ (Category Slug)", name: "categorySlug", widget: "string" }
+              - { label: "উপবিভাগ স্লাগ (Subcategory Slug)", name: "subcategorySlug", widget: "string", required: false }
+              - { label: "ট্যাগসমূহ (Tags)", name: "tags", widget: "list", required: false }
+              - { label: "প্রতিবেদক (Reporter)", name: "reporter", widget: "string" }
+              - { label: "পদবি (Reporter Role)", name: "reporterRole", widget: "string", required: false }
+              - { label: "স্থান (Location)", name: "reporterLocation", widget: "string", required: false }
+              - { label: "প্রধান ছবি (Featured Image)", name: "featuredImage", widget: "image", required: false }
+              - { label: "ছবির ক্যাপশন", name: "featuredImageCaption", widget: "string", required: false }
+              - { label: "ছবির Alt Text", name: "featuredImageAlt", widget: "string", required: false }
+              - label: "অবস্থা (Status)"
+                name: "status"
+                widget: "select"
+                options: ["published", "draft", "scheduled", "unpublished"]
+                default: "draft"
+              - { label: "প্রকাশের সময়", name: "publishedAt", widget: "datetime" }
+              - { label: "হালনাগাদের সময়", name: "updatedAt", widget: "datetime" }
+              - { label: "প্রধান সংবাদ (Featured)", name: "isFeatured", widget: "boolean", default: false }
+              - { label: "সম্পাদকের পছন্দ", name: "isEditorsChoice", widget: "boolean", default: false }
+              - { label: "জনপ্রিয় (Popular)", name: "isPopular", widget: "boolean", default: false }
+              - { label: "জরুরি সংবাদ (Breaking)", name: "isBreaking", widget: "boolean", default: false }
+              - { label: "ভিডিও সংবাদ", name: "isVideo", widget: "boolean", default: false, required: false }
+              - { label: "ভিডিও URL", name: "videoUrl", widget: "string", required: false }
+              - { label: "ভিডিও দৈর্ঘ্য", name: "videoDuration", widget: "string", required: false }
+              - { label: "পাঠক সংখ্যা", name: "views", widget: "number", default: 0 }
+              - { label: "কাস্টম মেটা টাইটেল", name: "metaTitle", widget: "string", required: false }
+              - { label: "কাস্টম মেটা বিবরণ", name: "metaDescription", widget: "text", required: false }
+
+      - name: "categories"
+        label: "বিভাগসমূহ (Categories)"
+        file: "content/categories.json"
+        fields:
+          - label: "Categories"
+            name: "categories"
+            widget: "list"
+            summary: "{{fields.name}} (/category/{{fields.slug}})"
+            fields:
+              - { label: "স্লাগ", name: "slug", widget: "string" }
+              - { label: "বাংলা নাম", name: "name", widget: "string" }
+              - { label: "ইংরেজি নাম", name: "englishName", widget: "string" }
+              - { label: "বিবরণ", name: "description", widget: "text" }
+              - { label: "ক্রম", name: "order", widget: "number", default: 1 }
+              - { label: "সক্রিয়", name: "enabled", widget: "boolean", default: true }
+              - { label: "মূল বিভাগ স্লাগ (ঐচ্ছিক)", name: "parentSlug", widget: "string", required: false }
+              - { label: "বিভাগের ছবি", name: "image", widget: "image", required: false }
+
+      - name: "breaking"
+        label: "জরুরি সংবাদ টিকার (Breaking News)"
+        file: "content/breaking.json"
+        fields:
+          - { label: "টিকার চালু", name: "enabled", widget: "boolean", default: true }
+          - { label: "শিরোনাম লেবেল", name: "label", widget: "string", default: "জরুরি সংবাদ" }
+          - { label: "গতি (সেকেন্ডে এক চক্র)", name: "speedSeconds", widget: "number", default: 38 }
+          - label: "সংবাদ তালিকা"
+            name: "items"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "শিরোনাম", name: "text", widget: "string" }
+              - { label: "সংশ্লিষ্ট সংবাদ স্লাগ", name: "articleSlug", widget: "string", required: false }
+              - { label: "অগ্রাধিকার", name: "priority", widget: "select", options: ["high", "normal"], default: "normal" }
+              - { label: "সক্রিয়", name: "enabled", widget: "boolean", default: true }
+              - { label: "সময়", name: "createdAt", widget: "datetime" }
+
+      - name: "ads"
+        label: "অ্যাডস্টেরা বিজ্ঞাপন (Adsterra Ads)"
+        file: "content/ads.json"
+        fields:
+          - { label: "গ্লোবাল বিজ্ঞাপন চালু", name: "globalEnabled", widget: "boolean", default: false }
+          - { label: "Popunder চালু", name: "popunderEnabled", widget: "boolean", default: false }
+          - { label: "Popunder কোড (শুধুমাত্র অ্যাডমিন)", name: "popunderCode", widget: "code", default_language: "html", output_code_only: true }
+          - { label: "Social Bar চালু", name: "socialBarEnabled", widget: "boolean", default: false }
+          - { label: "Social Bar কোড (শুধুমাত্র অ্যাডমিন)", name: "socialBarCode", widget: "code", default_language: "html", output_code_only: true }
+          - label: "ব্যানার প্লেসমেন্টসমূহ"
+            name: "banners"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "নাম", name: "name", widget: "string" }
+              - { label: "অবস্থান", name: "location", widget: "select", options: ["below-nav", "homepage-top", "between-sections", "sidebar", "in-article", "below-article", "footer"] }
+              - { label: "সক্রিয়", name: "enabled", widget: "boolean", default: true }
+              - { label: "ডেস্কটপে দেখান", name: "desktopEnabled", widget: "boolean", default: true }
+              - { label: "মোবাইলে দেখান", name: "mobileEnabled", widget: "boolean", default: true }
+              - { label: "ব্যানার স্ক্রিপ্ট কোড", name: "code", widget: "code", default_language: "html", output_code_only: true, required: false }
+              - { label: "প্রস্থ (px)", name: "width", widget: "number", default: 728 }
+              - { label: "উচ্চতা (px)", name: "height", widget: "number", default: 90 }
+
+      - name: "settings"
+        label: "ওয়েবসাইট সেটিংস (Site Settings)"
+        file: "content/settings.json"
+        fields:
+          - { label: "ওয়েবসাইটের নাম", name: "siteName", widget: "string" }
+          - { label: "ইংরেজি নাম", name: "englishName", widget: "string" }
+          - { label: "ট্যাগলাইন", name: "tagline", widget: "string" }
+          - { label: "বিবরণ", name: "description", widget: "text" }
+          - { label: "ওয়েবসাইট URL", name: "siteUrl", widget: "string" }
+          - { label: "সম্পাদক", name: "editorName", widget: "string" }
+          - { label: "প্রকাশক", name: "publisherName", widget: "string" }
+          - { label: "ঠিকানা", name: "address", widget: "string" }
+          - { label: "ফোন", name: "phone", widget: "string" }
+          - { label: "ইমেইল", name: "email", widget: "string" }
+          - { label: "কপিরাইট", name: "copyrightText", widget: "string" }
