@@ -34,6 +34,13 @@
       "priority": "normal",
       "enabled": true,
       "createdAt": "2026-12-20T07:10:00+06:00"
+    },
+    {
+      "priority": "normal",
+      "enabled": true,
+      "createdAt": "2026-12-23T14:07:00.000+06:00",
+      "id": "brk-5",
+      "text": "চুরি হওয়া ১০ লাখ টাকা ফেরত পেলেন শফিকুল আলম"
     }
   ]
 }
